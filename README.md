@@ -194,3 +194,12 @@ public class Inserir {
     }
 }
 ```
+---
+
+## 6. Como Executar
+
+1. No arquivo **Inserir.java**, clique com o botão direito em qualquer parte do código.
+2. Clique na opção **Run File**.
+3. Se tudo estiver correto, aparecerá a mensagem **BUILD SUCCESSFUL** em verde no seu terminal.
+
+---
